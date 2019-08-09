@@ -1,9 +1,1 @@
-Welcome to the simExam wiki!
-
-# Rmark
-
-```{r}
-rnorm(100)
-```
-
-Does this work?
+(this is where my Wikis would go... as if)
